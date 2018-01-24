@@ -2,7 +2,7 @@
 
 # OpenVPN installation on the robot
 
-1. get your user set up by [Marc](marc@hanheide.net), this will be zip file named something like `lcas-USERNAME-194.80.55.142.zip`
+1. get your user set up by [Marc](mailto:marc@hanheide.net), this will be zip file named something like `lcas-USERNAME-194.80.55.142.zip`
 1. install openvpn on your machine. For Linux:
     1. `sudo apt-get update`
     1. `sudo apt-get -y install network-manager-openvpn-gnome` (or whatever network manager you use, but install openvpn client)
