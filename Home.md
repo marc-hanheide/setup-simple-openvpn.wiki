@@ -11,6 +11,9 @@
     1. click "Add"
     1. choose "Import a saved VPN configuration", then "Create"
     1. choose the file `~/lcas-openvpn/lcas-USERNAME.ovpn` (or similar)
+    1. under "IP setting -> Routes" choose to only use the connection for resources on this network
 1. Whenever you need it, initiate the VPN connection by clicking "VPN Connections -> NAME" in network-manager (after a while small padlock should appear)
+
+_note:_ You may have to restart the network-manager thing before the VPN connection appears.
 
 For OSX, I recommend [tunnelblick](https://tunnelblick.net/), for Windows, help yourself.
